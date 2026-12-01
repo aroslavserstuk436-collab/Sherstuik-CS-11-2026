@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+}
+
+.page {
+    display: grid;
+    justify-content: center;
+    padding: 49px 0;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 350px 168px 350px;
+    column-gap: 22px;
+    align-items: center;
+}
+
+.circle {
+    grid-column: 2;
+    grid-row: 1;
+    width: 168px;
+    height: 168px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.card {
+    display: grid;
+    align-content: start;
+    justify-items: start;
+    grid-row: 1;
+    padding: 32px 24px 28px 24px;
+    background-color: #f2f2f2;
+    border-radius: 50px;
+}
+
+.card-right {
+    grid-column: 3;
+}
+
+.card-left {
+    grid-column: 1;
+    justify-items: end;
+    text-align: right;
+}
+
+h2 {
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 20px;
+    color: #111;
+    margin-bottom: 16px;
+}
+
+p {
+    width: 270px;
+    font-size: 14px;
+    line-height: 20px;
+    color: #999;
+    margin-bottom: 24px;
+}
+
+button {
+    height: 36px;
+    padding: 0 24px;
+    border: none;
+    border-radius: 18px;
+    background-color: #20f255;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #111;
+    cursor: pointer;
+    transition: background-color 0.15s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #1ad94b;
+}
+
+button:active {
+    background-color: #17c043;
+    transform: scale(0.95);
+}
