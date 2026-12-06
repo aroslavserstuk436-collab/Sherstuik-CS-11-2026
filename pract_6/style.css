@@ -1,0 +1,130 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  color: #fff8e9;
+  background: #191510;
+  font-family: serif;
+}
+.cover {
+  min-height: 100vh;
+  padding: 24px 4vw 5vh;
+  display: flex;
+  flex-direction: column;
+  background:
+    linear-gradient(#170e0766, transparent 45%, #170e0730),
+    url("FFTablet_1100x.progressive.webp") center / cover;
+}
+header,
+.intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header {
+  position: relative;
+  min-height: 54px;
+}
+nav,
+.project,
+.masthead p {
+  font: bold 0.84rem serif;
+  text-transform: uppercase;
+  letter-spacing: 0.17em;
+}
+nav {
+  display: flex;
+  gap: 2.8vw;
+  flex-wrap: wrap;
+}
+.mark {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  height: 48px;
+  transform: translateX(-50%);
+}
+.project {
+  border: 1px solid;
+  padding: 16px 25px;
+}
+.mobile-link {
+  display: none;
+}
+.masthead {
+  text-align: center;
+}
+h1 {
+  text-transform: uppercase;
+  font: normal 14.2vw/1 serif;
+  letter-spacing: -0.045em;
+  transform: scaleY(1.28);
+  margin: 6vh 0 2.5vh;
+}
+.masthead p {
+  margin: 0;
+}
+.intro {
+  margin-top: auto;
+  align-items: end;
+  padding-top: 24vh;
+}
+.intro p {
+  max-width: 350px;
+  font-size: clamp(1.25rem, 2.1vw, 1.9rem);
+  line-height: 1.25;
+}
+.intro img {
+  width: min(19vw, 250px);
+}
+@media (max-width: 1199px) {
+  .cover {
+    padding-bottom: 6vh;
+  }
+  header {
+    justify-content: flex-end;
+  }
+  .project,
+  .mark,
+  h1,
+  .masthead p span {
+    display: none;
+  }
+  .mobile-link {
+    display: inline;
+  }
+  .masthead {
+    margin: 7vh auto 0;
+  }
+  .intro {
+    margin: 0;
+    flex: 1;
+    padding: 0;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+  }
+  .intro p {
+    max-width: 750px;
+    margin: 2rem auto 3rem;
+    font-size: clamp(1.25rem, 2.8vw, 2.1rem);
+  }
+  .intro img {
+    margin-top: auto;
+    width: 180px;
+  }
+}
+@media (max-width: 560px) {
+  nav {
+    justify-content: center;
+    gap: 12px;
+    font-size: 0.64rem;
+  }
+  header {
+    justify-content: center;
+  }
+  .masthead {
+    line-height: 1.5;
+  }
+}
