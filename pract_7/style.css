@@ -1,0 +1,51 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f1f5f4;
+  color: #203a37;
+  font: 1rem/1.5 sans-serif;
+}
+main {
+  width: min(1050px, 92%);
+  margin: 3rem auto;
+}
+#tasks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+  gap: 1rem;
+}
+form {
+  background: white;
+  padding: 1.3rem;
+  border: 1px solid #becfc9;
+  border-radius: 10px;
+}
+h2 {
+  margin-top: 0;
+  font-size: 1.15rem;
+}
+label,
+output {
+  display: block;
+  margin-top: 0.6rem;
+}
+input,
+button {
+  width: 100%;
+  padding: 0.65rem;
+  font: inherit;
+  border: 1px solid #9cb2aa;
+  border-radius: 4px;
+}
+button {
+  margin-top: 1rem;
+  background: #20564b;
+  color: white;
+  cursor: pointer;
+}
+output {
+  overflow-wrap: anywhere;
+  font-weight: bold;
+}
