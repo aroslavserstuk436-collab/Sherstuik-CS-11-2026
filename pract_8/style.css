@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+header {
+  height: 20vh;
+  min-height: 96px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2vh;
+  padding-top: 2vh;
+  background: #525252;
+}
+
+textarea {
+  resize: none;
+  width: 50%;
+  height: 47%;
+  font-size: clamp(10px, 1vw, 24px);
+  line-height: 1.1;
+  padding: 0.3em 0.5em;
+  border-radius: 0.5em;
+}
+
+button {
+  padding: 0.4em 0.5em;
+  border: none;
+  border-radius: 24px;
+  background: white;
+  color: #3c4043;
+  font-size: clamp(12px, 1.25vw, 24px);
+  cursor: pointer;
+  box-shadow: 0 1px 3px #0003, 0 4px 8px #0002;
+}
+
+button:hover {
+  background: #f6f9fe;
+  color: #174ea6;
+}
+
+button:focus {
+  outline: 1px solid #4285f4;
+}
+
+main {
+  min-height: 80vh;
+  padding: clamp(10px, 1.05vw, 20px);
+  font-size: clamp(24px, 2.5vw, 48px);
+  background-image: url("./images/view-white-crumpled-paper.jpg");
+  background-size: 156.25%;
+}
+
+main img,
+main span {
+  animation: appears 0.25s both;
+}
+
+main img {
+  height: 1em;
+  position: relative;
+}
+
+main span {
+  margin-right: 0.5em;
+}
+
+@keyframes appears {
+  0% {
+    opacity: 0;
+    transform: translateY(-1.5em);
+  }
+
+  45% {
+    transform: translateY(0.5em);
+  }
+
+  55% {
+    transform: translateY(-0.5em);
+  }
+}
