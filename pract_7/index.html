@@ -10,7 +10,137 @@
   <body>
     <main>
       <h1>Калькулятори</h1>
-      <div id="tasks"></div>
+      <div id="tasks">
+        <form data-calculator="sides">
+          <h2>1. Площа за трьома сторонами</h2>
+          <label>
+            Сторона a
+            <input name="a" inputmode="decimal" required />
+          </label>
+          <label>
+            Сторона b
+            <input name="b" inputmode="decimal" required />
+          </label>
+          <label>
+            Сторона c
+            <input name="c" inputmode="decimal" required />
+          </label>
+          <button type="submit">Обчислити</button>
+          <output></output>
+        </form>
+
+        <form data-calculator="angle">
+          <h2>2. Площа за двома сторонами й кутом</h2>
+          <label>
+            Сторона a
+            <input name="a" inputmode="decimal" required />
+          </label>
+          <label>
+            Сторона b
+            <input name="b" inputmode="decimal" required />
+          </label>
+          <label>
+            Кут між ними (°)
+            <input name="angle" inputmode="decimal" required />
+          </label>
+          <button type="submit">Обчислити</button>
+          <output></output>
+        </form>
+
+        <form data-calculator="height">
+          <h2>3. Площа за основою і висотою</h2>
+          <label>
+            Основа
+            <input name="base" inputmode="decimal" required />
+          </label>
+          <label>
+            Висота
+            <input name="height" inputmode="decimal" required />
+          </label>
+          <button type="submit">Обчислити</button>
+          <output></output>
+        </form>
+
+        <form data-calculator="height">
+          <h2>4. Площа за стороною і висотою</h2>
+          <label>
+            Сторона
+            <input name="base" inputmode="decimal" required />
+          </label>
+          <label>
+            Висота до сторони
+            <input name="height" inputmode="decimal" required />
+          </label>
+          <button type="submit">Обчислити</button>
+          <output></output>
+        </form>
+
+        <form data-calculator="circle">
+          <h2>5. Площа через описане коло</h2>
+          <label>
+            Сторона a
+            <input name="a" inputmode="decimal" required />
+          </label>
+          <label>
+            Сторона b
+            <input name="b" inputmode="decimal" required />
+          </label>
+          <label>
+            Сторона c
+            <input name="c" inputmode="decimal" required />
+          </label>
+          <label>
+            Радіус R
+            <input name="radius" inputmode="decimal" required />
+          </label>
+          <button type="submit">Обчислити</button>
+          <output></output>
+        </form>
+
+        <form data-calculator="palindrome">
+          <h2>6. Паліндром</h2>
+          <label>
+            Число
+            <input name="number" inputmode="numeric" required />
+          </label>
+          <button type="submit">Перевірити</button>
+          <output></output>
+        </form>
+
+        <form data-calculator="anagram">
+          <h2>7. Анаграма</h2>
+          <label>
+            Перше слово
+            <input name="first" required />
+          </label>
+          <label>
+            Друге слово
+            <input name="second" required />
+          </label>
+          <button type="submit">Перевірити</button>
+          <output></output>
+        </form>
+
+        <form data-calculator="fibonacci">
+          <h2>8. Число Фібоначчі за номером</h2>
+          <label>
+            Порядковий номер (від 1)
+            <input name="position" inputmode="numeric" required />
+          </label>
+          <button type="submit">Обчислити</button>
+          <output></output>
+        </form>
+
+        <form data-calculator="inFibonacci">
+          <h2>9. Належність до послідовності Фібоначчі</h2>
+          <label>
+            Число
+            <input name="number" inputmode="numeric" required />
+          </label>
+          <button type="submit">Перевірити</button>
+          <output></output>
+        </form>
+      </div>
     </main>
   </body>
 </html>
