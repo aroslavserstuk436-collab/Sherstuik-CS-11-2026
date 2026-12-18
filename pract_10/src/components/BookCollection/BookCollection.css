@@ -1,0 +1,46 @@
+.collection {
+  background: #f6fbfc;
+  text-align: center;
+  padding: clamp(32px, 4vw, 75px) 0;
+}
+.collection > .wrap > p {
+  font-size: clamp(1.2rem, 1.7vw, 2rem);
+  margin: 0;
+}
+.shelf {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 62px 7.5%;
+  background: white;
+  padding: clamp(15px, 3vw, 50px);
+}
+.book h3 {
+  font-size: clamp(1.3rem, 1.7vw, 2rem);
+  margin-bottom: 0;
+}
+.price {
+  font: bold clamp(1rem, 1.25vw, 1.5rem) sans-serif;
+  color: #28565e;
+}
+.price del {
+  color: #a6ced0;
+  font-weight: normal;
+  margin-right: 0.4em;
+}
+.book button {
+  padding: 1em 2.2em;
+  border: 0;
+  background: #a9d6d9;
+  font-size: clamp(0.75rem, 1vw, 1.05rem);
+  text-transform: uppercase;
+  cursor: pointer;
+}
+@media (max-width: 720px) {
+  .shelf {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 16px;
+  }
+  .book button {
+    padding: 1em;
+  }
+}

@@ -1,0 +1,24 @@
+@media (min-width: 721px) {
+  .best-selling {
+    grid-template-columns: 1fr 1.86fr;
+  }
+}
+.best-selling h1 {
+  max-width: 7ch;
+  font-size: clamp(3rem, 7vw, 7.5rem);
+  line-height: 0.96;
+  margin: 0.2em 0;
+  letter-spacing: -0.02em;
+}
+.best-selling p:first-child {
+  font: clamp(1.2rem, 1.7vw, 2rem) serif;
+}
+.best-selling .button {
+  display: inline-block;
+  background: #66888c;
+  color: white;
+  box-shadow: 6px 6px #c5d2e8;
+  padding: 1.4em 4em;
+  text-transform: uppercase;
+  font: clamp(0.75rem, 1vw, 1.1rem) sans-serif;
+}

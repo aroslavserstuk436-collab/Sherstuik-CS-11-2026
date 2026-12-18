@@ -1,0 +1,47 @@
+.bar,
+nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.bar {
+  min-height: 120px;
+  justify-content: space-between;
+  padding: 17px 0;
+}
+
+.bar .logo {
+  width: min(215px, 55vw);
+}
+
+nav {
+  justify-content: center;
+  gap: clamp(16px, 3vw, 48px);
+  font-size: clamp(1rem, 1.1vw, 1.25rem);
+  text-transform: uppercase;
+}
+
+nav a:first-child {
+  color: #d5edef;
+}
+
+.cart {
+  font-size: 1.8rem;
+  white-space: nowrap;
+}
+
+.cart sup {
+  font-size: 0.9rem;
+  background: #34576b;
+  border-radius: 50%;
+  padding: 2px 5px;
+}
+
+@media (max-width: 980px) {
+  nav {
+    order: 3;
+    width: 100%;
+  }
+}
