@@ -1,0 +1,17 @@
+.cast > div {
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 16px;
+  overflow-wrap: anywhere;
+}
+.cast small {
+  display: block;
+}
+.cast img {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  object-fit: cover;
+  float: left;
+  margin-right: 0.75rem;
+}

@@ -1,0 +1,25 @@
+#root:has(.missing) > header,
+#root:has(.missing) > footer {
+  display: none;
+}
+.missing h1 {
+  font-size: 6rem;
+  margin: 0.1em 0;
+}
+.error-icon {
+  width: fit-content;
+  margin: 0 auto 1.5rem;
+}
+.missing .panel {
+  margin: 3em auto;
+  text-align: center;
+  width: min(728px, 94%);
+  padding: min(5vw, 66px);
+}
+#root:has(.missing) {
+  background: white;
+}
+.missing strong {
+  color: #0284c7;
+  letter-spacing: 0.1em;
+}

@@ -1,0 +1,148 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f8fafc;
+  color: #111827;
+  font:
+    1rem/1.5 system-ui,
+    sans-serif;
+}
+#root {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+.wrap {
+  width: min(95%, 1820px);
+  margin-inline: auto;
+}
+a {
+  color: #075884;
+}
+main {
+  padding: 34px 0 64px;
+}
+h1 {
+  margin: 0 0 0.6em;
+  font-size: clamp(1.7rem, 4vw, 2.8rem);
+  line-height: 1.15;
+}
+.panel,
+.card {
+  border: 1px solid #e1e5ea;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 2px 5px #0001;
+}
+.panel {
+  padding: 22px;
+}
+input,
+select,
+button,
+.button {
+  min-height: 42px;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font: inherit;
+}
+input,
+select {
+  display: block;
+  width: 100%;
+}
+label {
+  display: block;
+  font-weight: bold;
+  font-size: 0.88rem;
+}
+button,
+.button {
+  color: white;
+  background: #0284c7;
+  border: 0;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+input,
+select,
+.secondary {
+  background: #f8fafc;
+  border: 1px solid #d8dee3;
+  color: #192534;
+}
+[role="alert"] {
+  color: #91362a;
+}
+.login,
+.missing {
+  flex: 1;
+  display: grid;
+  place-items: center;
+}
+.icon {
+  display: grid;
+  place-content: center;
+  border-radius: 12px;
+  font-size: 1.5rem;
+  color: #0284c7;
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  padding: 0.55em;
+}
+.login-heading,
+.dashboard-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.login-heading p,
+.dashboard-heading p {
+  margin: 0.25rem 0 0;
+  color: #475569;
+}
+.dashboard-heading > span,
+.chip,
+.tags span,
+.rating {
+  background: white;
+  padding: 0.35em 0.65em;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+.chip,
+.tags span {
+  background: #f0f9ff;
+  color: #036994;
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+.grid,
+.cast {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+@media (min-width: 1200px) {
+  .grid {
+    gap: 32px;
+  }
+}
+@media (max-width: 800px) {
+  .grid,
+  .cast {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 550px) {
+  .grid {
+    gap: 8px;
+  }
+}

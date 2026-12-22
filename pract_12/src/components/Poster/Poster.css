@@ -1,0 +1,12 @@
+.poster {
+  width: 100%;
+  aspect-ratio: 2/3;
+  object-fit: cover;
+  display: block;
+}
+.placeholder {
+  display: grid;
+  place-content: center;
+  background: #dbe6ee;
+  color: #3c5668;
+}

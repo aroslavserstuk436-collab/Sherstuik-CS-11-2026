@@ -1,0 +1,20 @@
+.dashboard-heading {
+  justify-content: space-between;
+  align-items: end;
+  margin: 20px 0 32px;
+  flex-wrap: wrap;
+}
+.dashboard-heading h1 {
+  margin: 0;
+}
+.empty {
+  width: min(620px, 94%);
+  margin: 3em auto;
+  padding: 4vw;
+  text-align: center;
+}
+@media (min-width: 1200px) {
+  .dashboard-heading {
+    margin-bottom: 38px;
+  }
+}
