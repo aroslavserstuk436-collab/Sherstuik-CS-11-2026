@@ -1,0 +1,31 @@
+.timer-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.3rem;
+}
+output {
+  font: 400 clamp(2rem, 11vw, 11rem) / 1.2 sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.timer-row button {
+  padding: 0;
+  width: clamp(4.5rem, 9vw, 8rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  color: white;
+  background: #169e95;
+}
+.timer-row button:last-child {
+  background: #4186c1;
+}
+.caption {
+  overflow-wrap: anywhere;
+  margin-top: 0.7rem;
+  color: #555;
+}
+.caption button {
+  background: transparent;
+  color: #46638b;
+  font-size: 0.8rem;
+}
