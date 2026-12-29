@@ -1,0 +1,16 @@
+footer {
+  margin-top: auto;
+  text-align: center;
+  padding: 22px;
+  color: #64748b;
+  font-size: 0.85rem;
+}
+.catalog-footer {
+  background: white;
+  border-top: 1px solid #e2e8f0;
+  padding: 30px 2.5%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
